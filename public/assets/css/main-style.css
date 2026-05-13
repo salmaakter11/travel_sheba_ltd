@@ -13001,13 +13001,14 @@ textarea {
 
 }
 
-@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+/* @media only screen and (min-width: 1200px) and (max-width: 1399px) {
 
   .choose-plan-nav .select-dropdown-section,
   .choose-plan-nav .custom-date-three {
     max-width: 205px;
   }
-}
+} */
+
 
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
 
