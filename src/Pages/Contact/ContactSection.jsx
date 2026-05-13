@@ -28,7 +28,7 @@ const ContactSection = () => {
       <section
         className="contact-area section-padding2"
         style={{
-          backgroundImage: "url(https://www.aoisqatar.com/wp-content/uploads/2019/01/map-bg.jpg)"
+          backgroundImage: "url(assets/images/travel-img/map-bg.jpg)"
         }}
       >
         <div className="position-relative contact-bg-before">
@@ -78,9 +78,11 @@ const ContactSection = () => {
                 </div>
                 <div className="contact-card">
                   <div className="contact-info">
-                    <h5>
-                      Mukto Bangla Shopping Complex, 4th Floor, Suite no:(13-17), Mirpur-1, Dhaka-1216
-                    </h5>
+                    <a target="_blank" href="https://maps.app.goo.gl/5MLhDA6FB5qXYmzZA">
+                      <h5>
+                        Dhaka Trade Centre, 11th Floor, Suite No (A), 99 Kazi Nazrul Islam Avenue, Kawran Bazar, Dhaka-1215, Bangladesh
+                      </h5>
+                    </a>
                   </div>
 
                   <div className="contact-section">
@@ -117,7 +119,7 @@ const ContactSection = () => {
       {/* Google Map */}
       <iframe
         className="map-frame"
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.5585020758936!2d90.35038727605219!3d23.798731086917705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c12e29750a05%3A0x4e853a962504f07a!2z4Kaf4KeN4Kaw4Ka-4Kat4KeH4KayIOCmtuCnh-CmrOCmviDgpqbgpqQg4KaV4Kau!5e0!3m2!1sbn!2sro!4v1741242254725!5m2!1sbn!2sro"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4493.486733847481!2d90.3925862!3d23.752744399999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b938f95b8afd%3A0xa95affda34482df6!2sDhaka%20Trade%20Centre!5e1!3m2!1sen!2sbd!4v1768466451712!5m2!1sen!2sbd"
         height="500"
         style={{ border: "15px", width: "100%" }}
         allowFullScreen=""
@@ -125,6 +127,7 @@ const ContactSection = () => {
         referrerPolicy="no-referrer-when-downgrade"
         title="Google Map"
       ></iframe>
+
       {/* End Map */}
     </>
   );

@@ -69,59 +69,18 @@ const Footer = () => {
                     <div className="logo">
                       <img src="assets/images/travel-logo.png" alt="Travel Sheba Logo" className="changeLogo" />
                     </div>
-                    <p className="pera">
-                      Travel is a transformative and enriching experience that allows individuals to explore new
-                      destinations, cultures, and landscapes.
-                    </p>
-                    <div className="d-flex mt-2 gap-1">
-                      <div className="social">
-                        <a href="https://www.facebook.com/TravelShebaLimited" target="_blank" rel="noopener noreferrer">
-                          <img
-                            src="assets/images/travel-img/facebook.png"
-                            className="img-fluid"
-                            width="30"
-                            alt="Facebook"
-                          />
-                        </a>
-                      </div>
-                      <div className="social">
-                        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
-                          <img
-                            src="assets/images/travel-img/youtube.png"
-                            className="img-fluid"
-                            width="30"
-                            alt="YouTube"
-                          />
-                        </a>
-                      </div>
-                      <div className="social">
-                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
-                          <img
-                            src="assets/images/travel-img/twitter.png"
-                            className="img-fluid"
-                            width="30"
-                            alt="Twitter"
-                          />
-                        </a>
-                      </div>
-                      <div className="social">
-                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
-                          <img
-                            src="assets/images/travel-img/instagram.png"
-                            className="img-fluid"
-                            width="30"
-                            alt="Instagram"
-                          />
-                        </a>
-                      </div>
-                    </div>
+                    <ul className="mt-4">
+                      <li><b>Trade License No :</b> </li>
+                      <li><b>MoCAT Certificate No: </b>  </li>
+                      <li><b>IATA No: </b> </li>
+                    </ul>
                   </div>
                 </div>
 
                 <div className="col-xl-3 col-lg-4 col-sm-6">
                   <div className="single-footer-caption">
                     <h4 className="title">Office Address</h4>
-                    <p>4th Floor, Space No:(13-17), Mukto Bangla Shopping Complex, Mirpur 1, Dhaka, Bangladesh</p>
+                   <a  target="_blank" href="https://maps.app.goo.gl/5MLhDA6FB5qXYmzZA"><p >Dhaka Trade Centre, 11th Floor, Suite No (A), 99 Kazi Nazrul Islam Avenue, Kawran Bazar, Dhaka-1215, Bangladesh</p></a>
                     <ul className="listing">
                       <li>
                         <a href="tel:01906297808">
@@ -139,6 +98,48 @@ const Footer = () => {
                         </a>
                       </li>
                     </ul>
+                  </div>
+                  <div className="d-flex mt-2 gap-1">
+                    <div className="social">
+                      <a href="https://www.facebook.com/TravelShebaLimited" target="_blank" rel="noopener noreferrer">
+                        <img
+                          src="assets/images/travel-img/facebook.png"
+                          className="img-fluid"
+                          width="30"
+                          alt="Facebook"
+                        /> 
+                      </a>
+                    </div>
+                    <div className="social">
+                      <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+                        <img
+                          src="assets/images/travel-img/youtube.png"
+                          className="img-fluid"
+                          width="30"
+                          alt="YouTube"
+                        />
+                      </a>
+                    </div>
+                    <div className="social">
+                      <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+                        <img
+                          src="assets/images/travel-img/twitter.png"
+                          className="img-fluid"
+                          width="30"
+                          alt="Twitter"
+                        />
+                      </a>
+                    </div>
+                    <div className="social">
+                      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                        <img
+                          src="assets/images/travel-img/instagram.png"
+                          className="img-fluid"
+                          width="30"
+                          alt="Instagram"
+                        />
+                      </a>
+                    </div>
                   </div>
                 </div>
 

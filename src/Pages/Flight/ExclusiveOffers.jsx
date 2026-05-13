@@ -1,10 +1,10 @@
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import "swiper/css";
+import { Autoplay } from "swiper/modules";   
 
 const ExclusiveOffers = () => {
   return (
-    <section className="section-gap ">
+    <section className="section-gap">
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-xl-7 col-lg-7">
@@ -13,14 +13,16 @@ const ExclusiveOffers = () => {
             </div>
           </div>
         </div>
+
         <div className="row">
           <div className="col-lg-12">
             <Swiper
+              modules={[Autoplay]}   
               spaceBetween={20}
               slidesPerView={3}
               loop={true}
               autoplay={{
-                delay: 2500,
+                delay: 2000, 
                 disableOnInteraction: false,
               }}
               breakpoints={{
@@ -49,9 +51,11 @@ const ExclusiveOffers = () => {
             </Swiper>
           </div>
         </div>
+
       </div>
     </section>
   );
 };
-
+ 
 export default ExclusiveOffers;
+

@@ -1,0 +1,1040 @@
+.tour-list-section .search-filter-section {
+    padding: 0px 5px 22px 2px;
+    border: 1px solid var(--tertiary-border);
+    border-radius: 12px;
+    box-shadow: 0px 4px 40px 0px rgba(176, 176, 176, 0.25);
+}
+
+.tour-list-section .search-filter-section .price-range-slider {
+    width: 100%;
+    padding-top: 4px;
+}
+
+.filter-block {
+    padding: 7px;
+    border-radius: 8px;
+    margin-bottom: 1px;
+}
+
+.filter-block h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 1px;
+    color: #333;
+}
+
+/* Label row */
+.filter-block label {
+    display: flex;
+    margin-bottom: 6px;
+    border-radius: 6px;
+
+    cursor: pointer;
+    margin: 2px 0;
+    transition: all 0.2s ease;
+}
+
+/* Container block */
+.filter-block {
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Each row */
+.filter-block label {
+    display: flex;
+    gap: 10px;
+    padding: 4px 10px;
+    margin-bottom: 6px;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover effect */
+.filter-block label:hover {
+    border-color: #d6e0ff;
+}
+
+/* Checkbox */
+.filter-block input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #4a6cf7;
+}
+
+/* Left text wrap fix */
+.filter-block label {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Price (RIGHT SIDE FIX 🔥) */
+.filter-block .float-end {
+    white-space: nowrap;
+    margin-left: auto;
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Better alignment: wrap text + checkbox */
+.filter-block label input {
+    flex-shrink: 0;
+}
+
+/* Optional: active (checked style) */
+.filter-block label:has(input:checked) {
+    background: #eef2ff;
+    border-color: #4a6cf7;
+}
+
+/* Make text + checkbox inline */
+.filter-block label {
+    gap: 8px;
+}
+
+/* Optional: checked state highlight */
+.filter-block input[type="checkbox"]:checked+span,
+.filter-block label:has(input:checked) {
+    background: #e9efff;
+    border-color: #4a6cf7;
+}
+
+/* Sidebar container */
+.search-filter-section {
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.time-label {
+    padding: 0 10px 0 5px;
+    border: 1px #d6d6d9 solid;
+}
+
+/* Heading */
+.heading {
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+.heading .title {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Filter Tags */
+.filter-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.filter-tags span {
+    background: #e6ecff;
+    color: #333;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Price Range */
+.price-range-slider {
+    margin-top: 1px;
+}
+
+.range-value {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#amount {
+    border: none;
+    font-weight: bold;
+}
+
+/* Apply button */
+.apply-btn {
+    background: #ff6b4a;
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.apply-btn:hover {
+    background: #e4573a;
+}
+
+/* Section titles */
+.search-filter-section h5 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+/* Checkbox style */
+.search-filter-section label {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+.search-filter-section input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* Active highlight */
+label.active {
+    border: 1px solid #ff6b4a;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+/* Time buttons */
+.btn-outline-dark {
+    border: 1px solid #ddd;
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.btn-outline-dark:hover {
+    background: #f5f5f5;
+}
+
+/* Offer list checkbox custom */
+.checkbox-label {
+    position: relative;
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+}
+
+.checkbox-style {
+    opacity: 0;
+    position: absolute;
+}
+
+.checkmark-style {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #ccc;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.checkbox-style:checked+.checkmark-style {
+    background: #ff6b4a;
+    border-color: #ff6b4a;
+}
+
+/* Language list */
+.offer-list .pera {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Small label text */
+.small-text {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+/* Range bar (same as your price slider style) */
+.range-bar {
+    height: 4px;
+    background: #ddd;
+    border-radius: 4px;
+    margin: 10px 0;
+    position: relative;
+}
+
+/* Bottom values */
+.range-time {
+    font-size: 13px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Divider feel */
+.search-filter-section>* {
+    border-bottom: 1px solid #f1f1f1;
+    padding-bottom: 10px;
+}
+
+.search-filter-section>*:last-child {
+    border-bottom: none;
+}
+
+.gap-12 {
+    gap: 12px;
+}
+
+.mb-12 {
+    margin-bottom: 12px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Right side */
+.top-bar .right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Sort */
+.sort-box select {
+    border: 1px solid #ddd;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Date Button */
+.date-btn {
+    border: 1px solid #ddd;
+    background: #fff;
+    padding: 3px 5px;
+    border-radius: 20px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.date-btn:hover {
+    background: #f5f5f5;
+}
+
+/* Arrow */
+.arrow {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Layout */
+.flight-section {
+    padding: 30px 0;
+}
+
+.sidebar {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.sidebar h5 {
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.sidebar label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+.sidebar input {
+    margin-right: 5px;
+}
+
+.filter-tags span {
+    display: inline-block;
+    background: #e6ecff;
+    padding: 5px 10px;
+    margin: 5px 5px 5px 0;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Top bar */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    background: #fff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+
+.price h4 {
+    color: #000;
+    font-weight: bold;
+}
+
+.price button {
+    background: #ff6b4a;
+    border: none;
+    padding: 6px 12px;
+    color: #fff;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.price button:hover {
+    background: #e4573a;
+}
+
+/* Active highlight */
+.sidebar label.active {
+    border: 1px solid red;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+
+
+.flight-card-advanced {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #c7cbd4;
+    overflow: hidden;
+    margin-bottom: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 4px 40px 0px rgba(176, 176, 176, 0.25);
+    position: relative;
+}
+
+/* Top */
+.fc-top {
+    display: grid;
+    grid-template-columns: 2fr 5fr 2fr;
+    align-items: center;
+    padding: 18px;
+    gap: 10px;
+}
+
+/* Airline */
+.fc-airline {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-right: 1px dashed #ddd;
+    padding-right: 15px;
+}
+
+.fc-airline img {
+    width: 40px;
+}
+
+.fc-airline h6 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.fc-airline p {
+    margin: 0;
+    font-size: 12px;
+    color: #777;
+}
+
+/* Route */
+.fc-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+/* City */
+.city {
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+/* Time */
+.fc-col h4 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.fc-col span {
+    font-size: 11px;
+    color: #777;
+}
+
+/* Middle line */
+.fc-middle {
+    width: 180px;
+}
+
+.fc-middle .line {
+    position: relative;
+    height: 2px;
+    background: #ddd;
+    margin: 6px 0;
+}
+
+.fc-middle .line::before,
+.fc-middle .line::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    background: #333;
+    border-radius: 50%;
+    position: absolute;
+    top: -3px;
+}
+
+.fc-middle .line::before {
+    left: 0;
+}
+
+.fc-middle .line::after {
+    right: 0;
+}
+
+.plane {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    color: #555;
+}
+
+.fc-middle p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.fc-middle small {
+    color: #777;
+}
+
+/* Price */
+.fc-price {
+    border-left: 1px dashed #ddd;
+    padding-left: 15px;
+}
+
+.fc-price h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn-view {
+    margin-top: 6px;
+    background: #ff6b4a;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.btn-view:hover {
+    background: #e4573a;
+}
+
+/* Bottom */
+.fc-bottom {
+    border-top: 1px dashed #eee;
+    padding: 10px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flight-details {
+    color: #f84219;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.flight-view {
+    color: #006eff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.flight-View {
+    color: #0a35f5;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.meta .green {
+    color: #1ca672;
+    font-size: 13px;
+    margin-left: 10px;
+}
+
+/* Utils */
+.text-center {
+    text-align: center;
+}
+
+.text-end {
+    text-align: right;
+}
+
+
+
+.flight-card-advanced::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: 0;
+    right: 0;
+    height: 10px;
+    z-index: 2;
+
+    background-image:
+        url('assets/images/Flight-Item-Substract-Top.svg'),
+        url('assets/images/Flight-Item-Substract-Top.svg');
+
+    background-repeat: no-repeat, no-repeat;
+
+    background-position: 260px top, 720px top;
+}
+
+.flight-card-advanced::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 10px;
+    z-index: 2;
+
+    background-image:
+        url('assets/images/Flight-Item-Substract-Bottom.svg'),
+        url('assets/images/Flight-Item-Substract-Bottom.svg');
+
+    background-repeat: no-repeat, no-repeat;
+
+    background-position: 260px bottom, 720px bottom;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================
+   TABLET (<= 992px)
+========================= */
+@media (max-width: 992px) {
+
+    .fc-top {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .fc-airline {
+        border-right: none;
+        border-bottom: 1px dashed #ddd;
+        padding-bottom: 10px;
+    }
+
+    .fc-route {
+        gap: 20px;
+        justify-content: space-between;
+    }
+
+    .fc-middle {
+        width: 100%;
+        text-align: center;
+    }
+
+    .fc-price {
+        border-left: none;
+        border-top: 1px dashed #ddd;
+        padding-top: 10px;
+        text-align: left;
+    }
+
+    .fc-price.text-end {
+        text-align: left;
+    }
+
+    .btn-view {
+        width: 100%;
+    }
+}
+
+/* =========================
+   MOBILE (<= 576px)
+========================= */
+@media (max-width: 576px) {
+    .flight-details {
+        margin: 12px;
+        font-size: 12px;
+    }
+
+    .meta {
+        margin: -13px;
+    }
+
+    .flight-View {
+        margin: 12px;
+        font-size: 12px;
+    }
+
+    .top-bar {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .fc-col h4 {
+        font-size: 18px;
+    }
+
+    .fc-middle img {
+        width: 120px;
+    }
+
+    .fc-bottom {
+        gap: 8px;
+        align-items: flex-start;
+    }
+
+
+
+    .fc-price h3 {
+        font-size: 18px;
+    }
+
+    .btn-view {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+
+
+small {
+    font-size: 0.8em;
+}
+
+.details-box {
+    display: none;
+    background: #f9f9f9;
+    padding: 15px;
+}
+
+/* MAIN CARD */
+.flight-details-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eee;
+}
+
+.fd-header {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* airline row */
+.fd-airline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* logo group */
+.airline-logos {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+}
+
+/* logo style */
+.airline-logos img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+
+}
+
+.fd-airline img {
+    width: 28px;
+}
+
+.fd-airline span {
+    font-weight: 600;
+    font-size: 0.89em;
+}
+
+.fd-airline small {
+    color: #666;
+}
+
+/* row layout */
+.fd-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
+
+/* left / right */
+.fd-left,
+.fd-right {
+    width: 35%;
+}
+
+.fd-right {
+    text-align: right;
+}
+
+/* middle timeline */
+.fd-middle {
+    width: 15%;
+    text-align: center;
+}
+
+.fd-middle span {
+    font-size: 13px;
+}
+
+.table th {
+    width: 30%;
+    font-size: 13px !important;
+}
+
+.table td {
+    font-size: 13px !important;
+}
+
+/* flight path */
+.flight-path {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* dots */
+.dot {
+    width: 6px;
+    height: 6px;
+    background: #999;
+    border-radius: 50%;
+}
+
+/* line */
+.flight-path::before {
+    content: '';
+    position: absolute;
+    width: 120px;
+    height: 1px;
+    background: #ccc;
+}
+
+/* plane */
+.plane {
+    font-size: 16px;
+    color: #333;
+}
+
+/* duration */
+.time {
+    font-size: 12px;
+    color: #555;
+}
+
+/* layover */
+
+.layover {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    font-size: 12px;
+}
+
+.border-round {
+    border: 1px dashed #3e3e3e;
+    border-radius: 7px;
+    padding: 3px;
+}
+
+.layover span {
+    font-weight: 600;
+    color: #e90a0a;
+}
+
+/* right line */
+.layover::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    border-top: 1px dashed #3e3e3e;
+}
+
+/* text */
+.layover span {
+    white-space: nowrap;
+}
+
+/* Fare */
+.price-box {
+    display: none;
+    padding: 20px;
+    background: #fff;
+}
+
+.fare-container {
+    display: flex;
+    gap: 15px;
+}
+
+.fare-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    /* 🔥 no gap for box style */
+    border: 1px solid #ddd;
+}
+
+/* Each box */
+.fare-card {
+    border-right: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+}
+
+/* Fix last column border */
+.fare-card:nth-child(4n) {
+    border-right: none;
+}
+
+/* hover subtle */
+.fare-card:hover {
+    background: #f9f9f9;
+}
+
+/* title */
+.fare-card h4 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.fare-card p {
+    margin-top: 6px;
+    margin-bottom: 7px;
+    font-size: 12px;
+    color: #666;
+}
+
+/* badge */
+.fare-card .red {
+    display: inline-block;
+    font-size: 11px;
+    color: #d32f2f;
+}
+
+/* button */
+.fare-card button {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: #ff5722;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* responsive */
+@media (max-width: 992px) {
+    .fare-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fare-card:nth-child(2n) {
+        border-right: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .fare-container {
+        grid-template-columns: 1fr;
+    }
+
+    .fare-card {
+        border-right: none;
+    }
+}
+
+.show {
+    display: block;
+}
+
+.fd-tabs-wrapper {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.fd-tab-btn {
+    background: none;
+    border: none;
+    padding: 10px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #666;
+    border-bottom: 2px solid transparent;
+}
+
+.fd-tab-btn.fd-active {
+    color: #333;
+    border-bottom: 2px solid #0d72b9;
+    font-weight: 600;
+}
+
+.fd-tab-content {
+    display: none;
+}
+
+.fd-tab-content.fd-active {
+    display: block;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

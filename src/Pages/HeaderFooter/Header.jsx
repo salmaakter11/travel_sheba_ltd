@@ -48,9 +48,11 @@ const Header = () => {
     <header className="header-area-two">
       {/* Top Header */}
       <div className="top-header-two">
-        <h4 className="title text-center m-0">
-          Mukto Bangla Shopping Complex, 4th Floor, Suite no:(13-17), Mirpur-1, Dhaka-1216
+       <a  target="_blank" href="https://maps.app.goo.gl/5MLhDA6FB5qXYmzZA">
+         <h4 className="title text-center text-white m-0">
+        Dhaka Trade Centre, 11th Floor, Suite No (A), 99 Kazi Nazrul Islam Avenue, Dhaka-1215
         </h4>
+       </a>
         <div className="contact">
           <p className="pera">
             <i className="ri-phone-line" /> 01906-297808
